@@ -1,0 +1,19 @@
+<section class="productos">
+
+  <h1>Productos</h1>
+
+  <div class="lista-productos">
+
+    <div class="producto" *ngFor="let producto of productos">
+
+      <h2>{{ producto.nombre }}</h2>
+
+      <p>{{ producto.descripcion }}</p>
+
+      <strong>Q{{ producto.precio }}</strong>
+
+    </div>
+
+  </div>
+
+</section>

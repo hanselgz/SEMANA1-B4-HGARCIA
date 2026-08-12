@@ -1,0 +1,28 @@
+.productos {
+  padding: 40px;
+  text-align: center;
+}
+
+.lista-productos {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.producto {
+  width: 220px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.producto h2 {
+  margin-top: 0;
+}
+
+.producto strong {
+  display: block;
+  margin-top: 15px;
+  font-size: 20px;
+}
